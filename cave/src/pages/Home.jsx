@@ -68,46 +68,28 @@ export default function Home() {
   return (
     <>
       <Navbar
+        onLogin={() => setAuthOpen(true)}
         search={search}
         setSearch={setSearch}
-        onLogin={() => setAuthOpen(true)}
       />
 
-      <main className="main-content">
-        <section className="hero">
+      <main className="main-content" id="top">
+        <section className="feed-intro" id="about">
           <div className="hero-copy">
-            <span className="eyebrow">THE CREATIVE DESIGN COLLECTION</span>
-
-            <h1>
-              Find your next
-              <br />
-              <span>visual identity.</span>
-            </h1>
-
-            <p>
-              Discover creative poster concepts for your business. Find a style
-              you love. Let's create something remarkable.
-            </p>
-          </div>
-
-          <div className="hero-side">
-            <span>01 — DISCOVER</span>
-            <span>02 — GET INSPIRED</span>
-            <span>03 — CREATE</span>
+            <span className="eyebrow">CAVE · FOOD & HOSPITALITY</span>
+            <h1>Ideas worth <span>keeping.</span></h1>
           </div>
         </section>
 
-        <section className="discover-section">
-          <div className="section-heading">
+        <section className="discover-section" id="work">
+          <div className="section-heading" id="archive">
             <div>
-              <span className="eyebrow">THE COLLECTION</span>
-              <h2>
-                Explore designs<span>.</span>
-              </h2>
+              <span className="eyebrow">EXPLORE THE COLLECTION</span>
+              <h2>For you</h2>
             </div>
 
             <span className="design-count">
-              {filteredPosters.length} DESIGNS
+              {filteredPosters.length.toString().padStart(2, "0")} IDEAS
             </span>
           </div>
 
@@ -147,10 +129,12 @@ export default function Home() {
         </section>
 
         <footer className="footer">
-          <a href="/" className="logo">
+          <a href="#top" className="logo">
             CAVE<span>.</span>
           </a>
-          <p>Ideas deserve great design.</p>
+          <a className="footer-contact" href="mailto:tracethepath75@gmail.com">
+            Have a project? Get in touch <span aria-hidden="true">↗</span>
+          </a>
           <span>© 2026 CAVE CREATIVE STUDIO</span>
         </footer>
       </main>
@@ -250,9 +234,6 @@ export default function Home() {
         </div>
       )}
 
-      <div className="demo-status" title="Frontend demonstration">
-        FRONTEND DEMO
-      </div>
     </>
   );
 }
