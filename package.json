@@ -1,0 +1,13 @@
+{
+  "name": "cave-menu",
+  "private": true,
+  "workspaces": [
+    "cave"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace cave",
+    "build": "npm run build --workspace cave",
+    "preview": "npm run preview --workspace cave"
+  }
+}
+
