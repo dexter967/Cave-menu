@@ -5,5 +5,6 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   base: '/Cave-menu/',
   plugins: [react(), tailwindcss()],
+  publicDir: false,
 });
 

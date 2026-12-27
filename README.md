@@ -9,13 +9,12 @@ npm ci
 npm run dev
 ```
 
-## Build
+## Build for GitHub Pages
 
 ```sh
 npm run build
 ```
 
-The GitHub Pages workflow builds `cave/` and publishes its `dist/` output on
-pushes to `main`. Before the first deployment, enable Pages in the repository's
-Settings → Pages and select **GitHub Actions** as the build and deployment
-source. Then rerun the `Deploy CAVE to GitHub Pages` workflow.
+The build writes the production `index.html` and assets to the repository root,
+which GitHub Pages publishes from the `main` branch root. Commit the generated
+root `index.html` and `assets/` after changing the app.
